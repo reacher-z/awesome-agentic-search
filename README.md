@@ -140,6 +140,11 @@ Engines with Reinforcement Learning](https://arxiv.org/abs/2503.09516) ![GitHub 
  > 👨‍🎓 **Mingyang Chen** · 📧 **Fan Yang** · 🏛️ **Baichuan** \
  > 📊 **Dataset**: Multi-Hop QA · 🤖 **Model**: Qwen-2.5-7B / 32B · 🎯 **Training**: GRPO
 
+[ScholarCopilot: Training Large Language Models for Academic Writing with Accurate Citations](https://arxiv.org/abs/2504.00824) [[Code](https://github.com/TIGER-AI-Lab/ScholarCopilot)]
+
+ > 👨‍🎓 **Yubo Wang** · 📧 **Wenhu Chen** · 🏛️ **TIGER-Lab** \
+ > 📊 **Dataset**: Academic Writing & Citation Retrieval (500K arXiv papers) · 🤖 **Model**: Qwen-2.5-7B · 🎯 **Training**: Joint Generation & Retrieval (`[RET]`)
+
 ### 🔄 Workflow-based
 [Search-o1: Agentic Search-Enhanced Large Reasoning Models](https://arxiv.org/abs/2501.05366):  [![[code]](https://img.shields.io/github/stars/sunnynexus/Search-o1?style=social)](https://github.com/sunnynexus/Search-o1)
 
